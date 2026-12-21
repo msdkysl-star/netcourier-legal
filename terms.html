@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NetCourier — Terms of Use</title>
+  <meta name="description" content="NetCourier Terms of Use (34 languages, auto-detected with manual language selector)" />
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #d97706;
+      --subtle: #f1f5f9;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1120;
+        --card: #151e2e;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --border: #1e293b;
+        --accent: #f59e0b;
+        --subtle: #0f172a;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 24px 16px 48px;
+    }
+    .wrap {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+    .brand {
+      font-size: 1rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+    select {
+      min-height: 40px;
+      padding: 6px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      font-size: 0.875rem;
+      font-weight: 500;
+    }
+    .nav-link {
+      min-height: 40px;
+      display: inline-flex;
+      align-items: center;
+      padding: 0 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      text-decoration: none;
+      font-size: 0.8125rem;
+      font-weight: 600;
+    }
+    .nav-link:hover { border-color: var(--accent); color: var(--accent); }
+    main {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 28px 24px;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 1.5rem;
+      line-height: 1.25;
+    }
+    .meta {
+      margin: 0 0 24px;
+      font-size: 0.8125rem;
+      color: var(--muted);
+    }
+    section { margin-bottom: 20px; }
+    h2 {
+      margin: 0 0 6px;
+      font-size: 1rem;
+      line-height: 1.35;
+    }
+    p {
+      margin: 0;
+      font-size: 0.9375rem;
+      color: var(--muted);
+    }
+    .footer-box {
+      margin-top: 24px;
+      padding: 16px;
+      border-radius: 12px;
+      background: var(--subtle);
+      border: 1px solid var(--border);
+      font-size: 0.875rem;
+    }
+    .footer-box p + p { margin-top: 8px; }
+    a.email {
+      color: var(--accent);
+      font-weight: 600;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand" id="app-brand">NetCourier</div>
+      <div class="controls">
+        <a class="nav-link" id="other-link" href="privacy.html">Privacy Policy</a>
+        <label for="lang-select" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);">Language</label>
+        <select id="lang-select"></select>
+      </div>
+    </header>
+    <main>
+      <h1 id="doc-title">Terms of Use</h1>
+      <p class="meta" id="doc-meta">Updated: 2026-12</p>
+      <div id="doc-sections"></div>
+      <div class="footer-box">
+        <p id="doc-governing">If any discrepancy arises between translated versions, the English version governs.</p>
+        <p><span id="contact-label">Support Email</span>: <a class="email" dir="ltr" href="mailto:netcourier.support@gmail.com">netcourier.support@gmail.com</a></p>
+      </div>
+    </main>
+  </div>
+  <script>
+    (function () {
+      var DATA = {"en":{"appName":"NetCourier","dir":"ltr","nativeName":"English","doc":{"title":"Terms of Use","updatedLabel":"Updated: 2026-12","sections":[{"heading":"1. Purpose of the App","body":"This app is a personal, offline-first earnings and expense calculator for delivery couriers. All figures and insights are informational estimates based on your inputs and do not constitute tax, legal, or accounting advice."},{"heading":"2. Free Trial & One-Time License","body":"New installs include a 14-day full-access trial with no card required. After day 14, existing records remain viewable, and backup export, backup restore, and monthly email summaries stay free. Adding or editing records requires a single one-time purchase (netcourier_premium)—there are no subscriptions or automatic renewals."},{"heading":"3. Store Refunds & Restoration","body":"Payments, refunds, and restores are handled under Google Play or Apple App Store terms. You can restore a previously completed purchase anytime on the same store account using Restore Purchases."},{"heading":"4. Data Responsibility","body":"Because records are stored locally on your device without a developer cloud server, you are responsible for saving backup files regularly before resetting, clearing app data, or replacing your device."},{"heading":"5. Limitation of Liability","body":"The app is provided \"as is\" without warranties beyond mandatory consumer rights under applicable law."}],"governingNote":"If any discrepancy arises between translated versions, the English version governs.","contactLabel":"Support Email"},"otherTitle":"Privacy Policy"},"tr":{"appName":"NetKurye","dir":"ltr","nativeName":"Türkçe","doc":{"title":"Kullanım Koşulları","updatedLabel":"Güncelleme: 2026-12","sections":[{"heading":"1. Uygulamanın Amacı","body":"Bu uygulama kuryeler için çevrimdışı çalışan kişisel gelir, gider ve net kâr hesaplama aracıdır. Gösterilen tüm tutarlar ve öneriler girdiğiniz verilere dayalı bilgilendirme amaçlı tahminlerdir; vergi, hukuk veya resmî muhasebe danışmanlığı yerine geçmez."},{"heading":"2. Ücretsiz Deneme ve Tek Seferlik Lisans","body":"İlk kurulumda kart gerekmeden 14 günlük tam erişim denemesi sunulur. 14. günden sonra geçmiş kayıtları görme, yedek indirme, yedek geri yükleme ve aylık e-posta özeti ücretsiz kalır. Yeni kayıt ve düzenleme için tek seferlik satın alma (netcourier_premium) gerekir; abonelik veya otomatik yenileme yoktur."},{"heading":"3. İade ve Geri Yükleme","body":"Ödeme, iade ve geri yükleme süreçleri Google Play veya Apple App Store koşullarına tabidir. Aynı mağaza hesabıyla Satın Almaları Geri Yükle düğmesinden lisansınızı ek ücret ödemeden yeniden açabilirsiniz."},{"heading":"4. Yedekleme Sorumluluğu","body":"Veriler yalnızca cihazınızda tutulduğu için telefonu sıfırlamadan, uygulama verilerini temizlemeden veya cihaz değiştirmeden önce düzenli tam yedek almak kullanıcının sorumluluğundadır."},{"heading":"5. Sorumluluk Sınırı","body":"Uygulama, yürürlükteki zorunlu tüketici hakları saklı kalmak kaydıyla \"olduğu gibi\" sunulur."}],"governingNote":"Çeviri sürümleri arasında herhangi bir farklılık olması hâlinde İngilizce sürüm esas alınır.","contactLabel":"Destek E-postası"},"otherTitle":"Gizlilik Politikası"},"de":{"appName":"NetKurier","dir":"ltr","nativeName":"Deutsch","doc":{"title":"Nutzungsbedingungen","updatedLabel":"Stand: 2026-12","sections":[{"heading":"1. Zweck der App","body":"Offline-Einnahmen- und Gewinnrechner für Kuriere. Alle Angaben sind unverbindliche Schätzungen und ersetzen keine Steuer- oder Rechtsberatung."},{"heading":"2. Testphase & Einmalkauf","body":"14 Tage Vollzugriff ohne Karte. Danach bleiben Ansicht, Backup, Wiederherstellung und Monats-E-Mail kostenlos. Neue Einträge erfordern einen Einmalkauf (netcourier_premium) ohne Abo."},{"heading":"3. Erstattungen & Wiederherstellung","body":"Zahlungen und Erstattungen richten sich nach den Bedingungen von Google Play oder Apple App Store. Über „Käufe wiederherstellen“ lässt sich die Lizenz erneut aktivieren."},{"heading":"4. Datensicherung","body":"Da alle Daten lokal liegen, erstellen Sie vor dem Zurücksetzen oder Gerätewechsel regelmäßig eine Sicherungsdatei."},{"heading":"5. Haftung","body":"Die App wird vorbehaltlich zwingender Verbraucherrechte „wie besehen“ bereitgestellt."}],"governingNote":"Bei Abweichungen zwischen Übersetzungen ist die englische Fassung maßgeblich.","contactLabel":"Support-E-Mail"},"otherTitle":"Datenschutzerklärung"},"fr":{"appName":"NetCoursier","dir":"ltr","nativeName":"Français","doc":{"title":"Conditions d’utilisation","updatedLabel":"Mise à jour : 2026-12","sections":[{"heading":"1. Objet de l’application","body":"Outil hors ligne de calcul de bénéfice net pour livreurs. Les estimations fournies ne constituent pas un conseil fiscal, juridique ou comptable."},{"heading":"2. Essai et licence unique","body":"14 jours d’essai complet sans carte. Ensuite, la consultation, la sauvegarde, la restauration et le résumé e-mail restent gratuits. L’ajout et l’édition demandent un achat unique (netcourier_premium) sans abonnement."},{"heading":"3. Remboursements et restauration","body":"Les paiements et remboursements relèvent de Google Play ou de l’App Store. Utilisez « Restaurer les achats » sur le même compte."},{"heading":"4. Responsabilité des sauvegardes","body":"Les données étant locales, il vous appartient d’enregistrer des sauvegardes avant toute réinitialisation ou changement d’appareil."},{"heading":"5. Limitation de responsabilité","body":"L’application est fournie « en l’état », sous réserve des droits impératifs des consommateurs."}],"governingNote":"En cas de divergence entre les traductions, la version anglaise prévaut.","contactLabel":"E-mail d’assistance"},"otherTitle":"Politique de confidentialité"},"es":{"appName":"NetReparto","dir":"ltr","nativeName":"Español","doc":{"title":"Términos de uso","updatedLabel":"Actualizado: 2026-12","sections":[{"heading":"1. Propósito","body":"Calculadora sin conexión de beneficio neto para repartidores. Los datos son estimaciones informativas y no sustituyen asesoría fiscal ni contable."},{"heading":"2. Prueba y licencia única","body":"14 días gratis sin tarjeta. Luego siguen siendo gratuitos la lectura, las copias, la restauración y el resumen por correo. Escribir o editar requiere una compra única (netcourier_premium), sin suscripciones."},{"heading":"3. Reembolsos y restauración","body":"Los pagos y reembolsos siguen las normas de Google Play o App Store. Puedes recuperar tu compra con Restaurar compras."},{"heading":"4. Copias de seguridad","body":"Al guardarse todo localmente, recuerda exportar tu copia antes de restablecer o cambiar de dispositivo."},{"heading":"5. Limitación de responsabilidad","body":"La app se ofrece \"tal cual\", respetando los derechos obligatorios del consumidor."}],"governingNote":"En caso de discrepancia entre traducciones, prevalece la versión en inglés.","contactLabel":"Correo de soporte"},"otherTitle":"Política de privacidad"},"it":{"appName":"NetCorriere","dir":"ltr","nativeName":"Italiano","doc":{"title":"Termini di utilizzo","updatedLabel":"Aggiornato: 2026-12","sections":[{"heading":"1. Scopo","body":"Strumento offline per il calcolo del guadagno netto dei rider. I valori sono stime informative e non costituiscono consulenza fiscale o contabile."},{"heading":"2. Prova e acquisto unico","body":"14 giorni completi senza carta. In seguito lettura, backup, ripristino e riepilogo e-mail restano gratuiti. L’aggiunta e la modifica richiedono un acquisto una tantum (netcourier_premium), senza abbonamento."},{"heading":"3. Rimborsi e ripristino","body":"Pagamenti e rimborsi sono gestiti da Google Play o App Store. Puoi ripristinare l’acquisto sullo stesso account."},{"heading":"4. Responsabilità dei dati","body":"Poiché i dati sono locali, salva regolarmente un backup prima di ripristinare o sostituire il dispositivo."},{"heading":"5. Limitazione di responsabilità","body":"L’app è fornita \"così com’è\", fatti salvi i diritti inderogabili del consumatore."}],"governingNote":"In caso di discrepanze tra traduzioni, prevale la versione in inglese.","contactLabel":"E-mail di supporto"},"otherTitle":"Informativa sulla privacy"},"pt":{"appName":"NetEntregador","dir":"ltr","nativeName":"Português","doc":{"title":"Termos de uso","updatedLabel":"Atualizado: 2026-12","sections":[{"heading":"1. Finalidade","body":"Calculadora offline de lucro líquido para entregadores. Os valores são estimativas e não substituem aconselhamento fiscal ou contábil."},{"heading":"2. Teste e licença única","body":"14 dias completos sem cartão. Depois, leitura, backup, restauração e e-mail mensal continuam gratuitos. Novos registros exigem compra única (netcourier_premium), sem assinatura."},{"heading":"3. Reembolsos e restauração","body":"Pagamentos e reembolsos seguem as políticas do Google Play ou App Store. Use Restaurar compras na mesma conta."},{"heading":"4. Backup","body":"Como os dados ficam locais, salve cópias regularmente antes de formatar ou trocar o aparelho."},{"heading":"5. Responsabilidade","body":"O aplicativo é fornecido \"como está\", respeitados os direitos legais do consumidor."}],"governingNote":"Em caso de divergência entre traduções, prevalece a versão em inglês.","contactLabel":"E-mail de suporte"},"otherTitle":"Política de privacidade"},"nl":{"appName":"NetKoerier","dir":"ltr","nativeName":"Nederlands","doc":{"title":"Gebruiksvoorwaarden","updatedLabel":"Bijgewerkt: 2026-12","sections":[{"heading":"1. Doel","body":"Offline nettowinstcalculator voor bezorgers. Bedragen zijn indicatieve schattingen en geen belasting- of boekhoudadvies."},{"heading":"2. Proefperiode & licentie","body":"14 dagen volledig gratis zonder kaart. Daarna blijven inzage, back-up, herstel en e-mailoverzicht gratis. Nieuwe invoer vereist een eenmalige aankoop (netcourier_premium) zonder abonnement."},{"heading":"3. Terugbetaling & herstel","body":"Betalingen en terugbetalingen verlopen via Google Play of de App Store. Gebruik Aankopen herstellen op hetzelfde account."},{"heading":"4. Back-upverantwoordelijkheid","body":"U bent zelf verantwoordelijk voor regelmatige back-ups vóór een reset of toestelwissel."},{"heading":"5. Aansprakelijkheid","body":"De app wordt geleverd \"zoals deze is\", met behoud van dwingende consumentenrechten."}],"governingNote":"Bij verschillen tussen vertalingen is de Engelse versie leidend.","contactLabel":"Ondersteuningsmail"},"otherTitle":"Privacybeleid"},"pl":{"appName":"NetKurier","dir":"ltr","nativeName":"Polski","doc":{"title":"Regulamin","updatedLabel":"Aktualizacja: 2026-12","sections":[{"heading":"1. Przeznaczenie","body":"Narzędzie offline do liczenia zysku netto kurierów. Wyniki mają charakter informacyjny i nie stanowią porady podatkowej ani księgowej."},{"heading":"2. Próba i licencja","body":"14 dni pełnego dostępu bez karty. Potem odczyt, kopie, przywracanie i e-mail miesięczny pozostają darmowe. Edycja wymaga jednorazowego zakupu (netcourier_premium), bez subskrypcji."},{"heading":"3. Zwroty i przywracanie","body":"Płatności i zwroty podlegają zasadom Google Play lub App Store. Zakup odzyskasz opcją Przywróć zakupy."},{"heading":"4. Kopie zapasowe","body":"Regularnie zapisuj kopie zapasowe przed resetem lub zmianą telefonu."},{"heading":"5. Odpowiedzialność","body":"Aplikacja jest udostępniana w stanie „tak jak jest”, z poszanowaniem praw konsumenta."}],"governingNote":"W przypadku rozbieżności między tłumaczeniami wiążąca jest wersja angielska.","contactLabel":"E-mail wsparcia"},"otherTitle":"Polityka prywatności"},"ru":{"appName":"НетКурьер","dir":"ltr","nativeName":"Русский","doc":{"title":"Условия использования","updatedLabel":"Обновлено: 2026-12","sections":[{"heading":"1. Назначение","body":"Офлайн-калькулятор чистой прибыли для курьеров. Данные носят справочный характер и не заменяют налоговую или бухгалтерскую консультацию."},{"heading":"2. Пробный период и лицензия","body":"14 дней без карты. Далее просмотр, резервное копирование, восстановление и e-mail-сводки остаются бесплатными. Новые записи открывает разовая покупка (netcourier_premium) без подписок."},{"heading":"3. Возвраты и восстановление","body":"Оплата и возвраты регулируются правилами Google Play или App Store. Покупку можно восстановить на том же аккаунте."},{"heading":"4. Сохранность копий","body":"Регулярно сохраняйте резервную копию перед сбросом или заменой устройства."},{"heading":"5. Ответственность","body":"Приложение предоставляется «как есть» с сохранением обязательных прав потребителя."}],"governingNote":"При расхождениях между переводами приоритет имеет английская версия.","contactLabel":"E-mail поддержки"},"otherTitle":"Политика конфиденциальности"},"uk":{"appName":"НетКурʼєр","dir":"ltr","nativeName":"Українська","doc":{"title":"Умови використання","updatedLabel":"Оновлено: 2026-12","sections":[{"heading":"1. Призначення","body":"Офлайн-калькулятор чистого прибутку для кур’єрів. Показники є оцінками та не є податковою чи бухгалтерською порадою."},{"heading":"2. Пробний період і ліцензія","body":"14 днів без картки. Далі перегляд, резервні копії, відновлення та e-mail-звіти безкоштовні. Редагування відкриває разова покупка (netcourier_premium) без підписок."},{"heading":"3. Повернення та відновлення","body":"Оплату й повернення обробляють Google Play або App Store. Відновлення доступне в тому ж акаунті."},{"heading":"4. Відповідальність за копії","body":"Регулярно зберігайте резервну копію перед скиданням чи зміною пристрою."},{"heading":"5. Відповідальність","body":"Застосунок надається «як є» зі збереженням законних прав споживача."}],"governingNote":"У разі розбіжностей між перекладами переважає англійська версія.","contactLabel":"E-mail підтримки"},"otherTitle":"Політика конфіденційності"},"ro":{"appName":"NetCurier","dir":"ltr","nativeName":"Română","doc":{"title":"Termeni de utilizare","updatedLabel":"Actualizat: 2026-12","sections":[{"heading":"1. Scop","body":"Calculator offline de profit net pentru curieri. Valorile sunt estimări informative, nu consultanță fiscală sau contabilă."},{"heading":"2. Probă și licență unică","body":"14 zile fără card. După expirare, citirea, backup-ul, restaurarea și raportul e-mail rămân gratuite. Editarea necesită achiziție unică (netcourier_premium), fără abonamente."},{"heading":"3. Rambursări și restaurare","body":"Plățile și rambursările sunt gestionate de Google Play sau App Store. Folosește Restaurare achiziții pe același cont."},{"heading":"4. Backup","body":"Salvează regulat o copie de rezervă înainte de resetare sau schimbarea telefonului."},{"heading":"5. Răspundere","body":"Aplicația este oferită „ca atare”, cu respectarea drepturilor legale ale consumatorului."}],"governingNote":"În caz de diferențe între traduceri, versiunea în limba engleză prevalează.","contactLabel":"E-mail suport"},"otherTitle":"Politică de confidențialitate"},"cs":{"appName":"NetKurýr","dir":"ltr","nativeName":"Čeština","doc":{"title":"Podmínky použití","updatedLabel":"Aktualizováno: 2026-12","sections":[{"heading":"1. Účel","body":"Offline kalkulačka čistého zisku pro kurýry. Částky jsou orientační odhady, nikoli daňové či účetní poradenství."},{"heading":"2. Zkušební verze a licence","body":"14 dní bez karty. Poté zůstává čtení, záloha, obnova i e-mail zdarma. Zápis vyžaduje jednorázový nákup (netcourier_premium) bez předplatného."},{"heading":"3. Vrácení peněz a obnova","body":"Platby a refundace řeší Google Play nebo App Store. Nákup obnovíte tlačítkem Obnovit nákupy."},{"heading":"4. Zálohování","body":"Před resetem nebo změnou zařízení si pravidelně ukládejte záložní soubor."},{"heading":"5. Odpovědnost","body":"Aplikace je poskytována „tak jak je“ při zachování zákonných práv spotřebitele."}],"governingNote":"V případě rozporu mezi překlady má přednost anglická verze.","contactLabel":"E-mail podpory"},"otherTitle":"Zásady ochrany soukromí"},"hu":{"appName":"NetFutár","dir":"ltr","nativeName":"Magyar","doc":{"title":"Felhasználási feltételek","updatedLabel":"Frissítve: 2026-12","sections":[{"heading":"1. Cél","body":"Offline nettó profit számító futároknak. Az adatok tájékoztató jellegűek, nem minősülnek adó- vagy könyvelési tanácsadásnak."},{"heading":"2. Próba és licenc","body":"14 nap kártya nélkül. Utána az olvasás, mentés, visszaállítás és havi e-mail ingyenes marad. A szerkesztéshez egyszeri vásárlás (netcourier_premium) kell, előfizetés nélkül."},{"heading":"3. Visszatérítés és visszaállítás","body":"A fizetés és visszatérítés a Google Play vagy az App Store feltételei szerint történik. A vásárlás bármikor visszaállítható."},{"heading":"4. Adatmentés","body":"Mivel az adatok helyben maradnak, visszaállítás vagy csere előtt rendszeresen mentsen."},{"heading":"5. Felelősség","body":"Az alkalmazás a kötelező fogyasztói jogok fenntartásával „adott állapotban” érhető el."}],"governingNote":"A fordítások közötti eltérés esetén az angol nyelvű változat az irányadó.","contactLabel":"Támogatási e-mail"},"otherTitle":"Adatvédelmi tájékoztató"},"sv":{"appName":"NetBud","dir":"ltr","nativeName":"Svenska","doc":{"title":"Användarvillkor","updatedLabel":"Uppdaterad: 2026-12","sections":[{"heading":"1. Syfte","body":"Offlineverktyg för nettovinstberäkning för bud. Siffrorna är uppskattningar och utgör inte skatte- eller redovisningsrådgivning."},{"heading":"2. Test & licens","body":"14 dagar gratis utan kort. Därefter är visning, säkerhetskopiering, återställning och e-post fortsatt gratis. Ny inmatning kräver engångsköp (netcourier_premium) utan prenumeration."},{"heading":"3. Återbetalning & återställning","body":"Betalningar och återbetalningar hanteras enligt Google Play eller App Store. Återställ köp fungerar på samma konto."},{"heading":"4. Säkerhetskopiering","body":"Spara regelbundet en säkerhetskopia innan återställning eller telefonbyte."},{"heading":"5. Ansvar","body":"Appen tillhandahålls i befintligt skick med förbehåll för tvingande konsumenträtt."}],"governingNote":"Vid eventuella skillnader mellan översättningar gäller den engelska versionen.","contactLabel":"Support-e-post"},"otherTitle":"Integritetspolicy"},"da":{"appName":"NetKurer","dir":"ltr","nativeName":"Dansk","doc":{"title":"Brugsvilkår","updatedLabel":"Opdateret: 2026-12","sections":[{"heading":"1. Formål","body":"Offline beregner af nettofortjeneste til bude. Alle tal er vejledende estimater og ikke skatte- eller regnskabsrådgivning."},{"heading":"2. Prøve og licens","body":"14 dage gratis uden kort. Derefter er læsning, backup, gendannelse og e-mail stadig gratis. Nye poster kræver engangskøb (netcourier_premium) uden abonnement."},{"heading":"3. Refusion & gendannelse","body":"Betaling og refusion følger reglerne hos Google Play eller App Store. Brug Gendan køb på samme konto."},{"heading":"4. Backup","body":"Gem jævnligt en backupfil før nulstilling eller udskiftning af enhed."},{"heading":"5. Ansvar","body":"Appen leveres \"som den er\" med respekt for gældende forbrugerrettigheder."}],"governingNote":"Ved uoverensstemmelser mellem oversættelser gælder den engelske version.","contactLabel":"Support-e-mail"},"otherTitle":"Privatlivspolitik"},"fi":{"appName":"NetKuriiri","dir":"ltr","nativeName":"Suomi","doc":{"title":"Käyttöehdot","updatedLabel":"Päivitetty: 2026-12","sections":[{"heading":"1. Tarkoitus","body":"Offline-nettotuottolaskuri läheteille. Luvut ovat arvioita eivätkä vero- tai kirjanpitoneuvontaa."},{"heading":"2. Kokeilu ja lisenssi","body":"14 päivää ilman korttia. Sen jälkeen katselu, varmuuskopio, palautus ja sähköposti pysyvät ilmaisina. Lisäys vaatii kertaostoksen (netcourier_premium) ilman tilausta."},{"heading":"3. Hyvitykset ja palautus","body":"Maksut ja hyvitykset määräytyvät Google Playn tai App Storen ehtojen mukaan. Palauta ostokset toimii samalla tilillä."},{"heading":"4. Varmuuskopiointi","body":"Tallenna varmuuskopio säännöllisesti ennen nollausta tai laitteen vaihtoa."},{"heading":"5. Vastuu","body":"Sovellus toimitetaan \"sellaisena kuin se on\" pakottavan kuluttajalainsäädännön puitteissa."}],"governingNote":"Mikäli käännöksissä on eroja, englanninkielinen versio on ensisijainen.","contactLabel":"Tukisähköposti"},"otherTitle":"Tietosuojakäytäntö"},"nb":{"appName":"NetBud","dir":"ltr","nativeName":"Norsk bokmål","doc":{"title":"Bruksvilkår","updatedLabel":"Oppdatert: 2026-12","sections":[{"heading":"1. Formål","body":"Offline kalkulator for nettofortjeneste for bud. Tallene er estimater og ikke skatte- eller regnskapsråd."},{"heading":"2. Prøve og lisens","body":"14 dager uten kort. Deretter er visning, backup, gjenoppretting og e-post fortsatt gratis. Nye føringer krever engangskjøp (netcourier_premium) uten abonnement."},{"heading":"3. Refusjon og gjenoppretting","body":"Betaling og refusjon følger reglene i Google Play eller App Store. Bruk Gjenopprett kjøp på samme konto."},{"heading":"4. Sikkerhetskopiering","body":"Lag jevnlig en sikkerhetskopi før tilbakestilling eller enhetsbytte."},{"heading":"5. Ansvar","body":"Appen leveres \"som den er\" med forbehold om ufravikelige forbrukerrettigheter."}],"governingNote":"Ved avvik mellom oversettelser gjelder den engelske versjonen.","contactLabel":"Brukerstøtte-e-post"},"otherTitle":"Personvernerklæring"},"el":{"appName":"NetΚούριερ","dir":"ltr","nativeName":"Ελληνικά","doc":{"title":"Όροι χρήσης","updatedLabel":"Ενημέρωση: 2026-12","sections":[{"heading":"1. Σκοπός","body":"Εργαλείο υπολογισμού καθαρού κέρδους εκτός σύνδεσης για διανομείς. Οι υπολογισμοί είναι εκτιμήσεις και όχι φορολογικές ή λογιστικές συμβουλές."},{"heading":"2. Δοκιμή & άδεια","body":"14 ημέρες χωρίς κάρτα. Έπειτα η προβολή, το αντίγραφο, η επαναφορά και το μηνιαίο email παραμένουν δωρεάν. Η επεξεργασία απαιτεί εφάπαξ αγορά (netcourier_premium) χωρίς συνδρομή."},{"heading":"3. Επιστροφές & επαναφορά","body":"Οι πληρωμές και επιστροφές διέπονται από το Google Play ή το App Store. Χρησιμοποιήστε Επαναφορά αγορών στον ίδιο λογαριασμό."},{"heading":"4. Αντίγραφα ασφαλείας","body":"Αποθηκεύετε τακτικά αντίγραφο ασφαλείας πριν από επαναφορά ή αλλαγή συσκευής."},{"heading":"5. Ευθύνη","body":"Η εφαρμογή παρέχεται «ως έχει», με την επιφύλαξη των υποχρεωτικών δικαιωμάτων καταναλωτή."}],"governingNote":"Σε περίπτωση ασυμφωνίας μεταξύ μεταφράσεων, υπερισχύει η αγγλική έκδοση.","contactLabel":"Email υποστήριξης"},"otherTitle":"Πολιτική απορρήτου"},"ar":{"appName":"نت مندوب","dir":"rtl","nativeName":"العربية","doc":{"title":"شروط الاستخدام","updatedLabel":"التحديث: 2026-12","sections":[{"heading":"1. غرض التطبيق","body":"أداة شخصية تعمل دون اتصال لحساب صافي الربح للمندوبين. الأرقام تقديرات إرشادية وليست استشارة ضريبية أو محاسبية."},{"heading":"2. التجربة والترخيص","body":"14 يومًا مجانًا دون بطاقة. بعدها تبقى المشاهدة والنسخ الاحتياطي والاستعادة وملخص البريد مجانية. تتطلب الإضافة والتعديل شراءً لمرة واحدة (netcourier_premium) دون اشتراك."},{"heading":"3. الاسترداد والاستعادة","body":"تخضع المدفوعات والاستردادات لسياسات Google Play أو App Store. يمكنك الاستعادة في أي وقت على نفس الحساب."},{"heading":"4. مسؤولية النسخ الاحتياطي","body":"نظرًا لكون البيانات محلية، فأنت مسؤول عن حفظ نسخ احتياطية قبل إعادة ضبط الجهاز أو استبداله."},{"heading":"5. حدود المسؤولية","body":"يُقدَّم التطبيق \"كما هو\" مع حفظ حقوق المستهلك الإلزامية قانونًا."}],"governingNote":"في حال وجود أي تعارض بين الترجمات، تُعتمد النسخة الإنجليزية.","contactLabel":"بريد الدعم"},"otherTitle":"سياسة الخصوصية"},"fa":{"appName":"نت‌پیک","dir":"rtl","nativeName":"فارسی","doc":{"title":"شرایط استفاده","updatedLabel":"به‌روزرسانی: 2026-12","sections":[{"heading":"1. هدف برنامه","body":"ماشین‌حساب آفلاین سود خالص برای پیک‌ها. نتایج تخمینی و آموزشی هستند و جایگزین مشاوره مالیاتی یا حسابداری نیستند."},{"heading":"2. دوره آزمایشی و مجوز","body":"۱۴ روز بدون کارت. پس از آن مشاهده، پشتیبان‌گیری، بازیابی و ایمیل ماهانه رایگان می‌ماند. ویرایش نیاز به خرید یک‌باره (netcourier_premium) بدون اشتراک دارد."},{"heading":"3. بازپرداخت و بازیابی","body":"پرداخت‌ها و بازپرداخت‌ها تابع قوانین Google Play یا App Store هستند. بازیابی روی همان حساب رایگان است."},{"heading":"4. مسئولیت پشتیبان","body":"به‌دلیل محلی بودن داده‌ها، ذخیره منظم فایل پشتیبان پیش از بازنشانی یا تعویض گوشی بر عهده شماست."},{"heading":"5. محدودیت مسئولیت","body":"برنامه «همان‌گونه که هست» و با رعایت حقوق قانونی مصرف‌کننده ارائه می‌شود."}],"governingNote":"در صورت وجود هرگونه اختلاف میان ترجمه‌ها، نسخه انگلیسی ملاک است.","contactLabel":"ایمیل پشتیبانی"},"otherTitle":"سیاست حفظ حریم خصوصی"},"he":{"appName":"נט־שליח","dir":"rtl","nativeName":"עברית","doc":{"title":"תנאי שימוש","updatedLabel":"עודכן: 2026-12","sections":[{"heading":"1. מטרת האפליקציה","body":"מחשבון רווח נקי אופליין לשליחים. הנתונים הם הערכות בלבד ואינם ייעוץ מס או חשבונאות."},{"heading":"2. ניסיון ורישיון","body":"14 ימים ללא כרטיס. לאחר מכן צפייה, גיבוי, שחזור וסיכום מייל נשארים בחינם. הוספה ועריכה דורשות רכישה חד־פעמית (netcourier_premium) ללא מנוי."},{"heading":"3. החזרים ושחזור","body":"תשלומים והחזרים כפופים לתנאי Google Play או App Store. ניתן לשחזר רכישה באותו חשבון."},{"heading":"4. אחריות לגיבוי","body":"מאחר שהמידע נשמר מקומית, באחריותך לשמור גיבויים לפני איפוס או החלפת מכשיר."},{"heading":"5. הגבלת אחריות","body":"האפליקציה מסופקת כמות שהיא, בכפוף לזכויות צרכן מחייבות."}],"governingNote":"בכל מקרה של סתירה בין תרגומים, הגרסה באנגלית היא הקובעת.","contactLabel":"אימייל תמיכה"},"otherTitle":"מדיניות פרטיות"},"ur":{"appName":"نیٹ کوریئر","dir":"rtl","nativeName":"اردو","doc":{"title":"استعمال کی شرائط","updatedLabel":"تازہ کاری: 2026-12","sections":[{"heading":"1. ایپ کا مقصد","body":"کوریئرز کے لیے آف لائن خالص منافع کیلکولیٹر۔ اعداد و شمار تخمینے ہیں اور ٹیکس یا اکاؤنٹنگ مشورہ نہیں ہیں۔"},{"heading":"2. مفت ٹرائل اور لائسنس","body":"14 دن بغیر کارڈ۔ اس کے بعد دیکھنا، بیک اپ، بحالی اور ای میل خلاصہ مفت رہتے ہیں۔ ترمیم کے لیے بغیر سبسکرپشن ایک بار کی خریداری (netcourier_premium) درکار ہے۔"},{"heading":"3. رقم کی واپسی اور بحالی","body":"ادائیگی اور واپسی Google Play یا App Store کی شرائط کے تحت ہوتی ہے۔ اسی اکاؤنٹ سے خریداری بحال کی جا سکتی ہے۔"},{"heading":"4. بیک اپ کی ذمہ داری","body":"مقامی ذخیرہ ہونے کی وجہ سے فون ری سیٹ یا تبدیل کرنے سے پہلے باقاعدہ بیک اپ لینا آپ کی ذمہ داری ہے۔"},{"heading":"5. ذمہ داری کی حد","body":"یہ ایپ قابلِ اطلاق صارف حقوق کے تحت \"جیسی ہے\" فراہم کی جاتی ہے۔"}],"governingNote":"تراجم کے درمیان کسی بھی اختلاف کی صورت میں انگریزی ورژن معتبر ہوگا۔","contactLabel":"سپورٹ ای میل"},"otherTitle":"رازداری کی پالیسی"},"hi":{"appName":"नेटकूरियर","dir":"ltr","nativeName":"हिन्दी","doc":{"title":"उपयोग की शर्तें","updatedLabel":"अद्यतन: 2026-12","sections":[{"heading":"1. उद्देश्य","body":"कूरियर के लिए ऑफ़लाइन शुद्ध लाभ कैलकुलेटर। आंकड़े अनुमान हैं और कर या लेखा सलाह नहीं हैं।"},{"heading":"2. ट्रायल और लाइसेंस","body":"14 दिन बिना कार्ड। बाद में देखना, बैकअप, रिस्टोर और ईमेल मुफ़्त रहते हैं। जोड़ने/संपादन के लिए बिना सब्सक्रिप्शन एकमुश्त खरीद (netcourier_premium) आवश्यक है।"},{"heading":"3. रिफ़ंड और रिस्टोर","body":"भुगतान और रिफ़ंड Google Play या App Store की शर्तों के अधीन हैं। उसी खाते से खरीद रिस्टोर की जा सकती है।"},{"heading":"4. बैकअप की ज़िम्मेदारी","body":"डेटा स्थानीय होने के कारण रीसेट या फ़ोन बदलने से पहले नियमित बैकअप लें।"},{"heading":"5. दायित्व सीमा","body":"ऐप अनिवार्य उपभोक्ता अधिकारों के अधीन \"जैसा है\" प्रदान किया जाता है।"}],"governingNote":"अनुवादों में किसी भी अंतर की स्थिति में अंग्रेज़ी संस्करण मान्य होगा।","contactLabel":"सपोर्ट ईमेल"},"otherTitle":"गोपनीयता नीति"},"bn":{"appName":"নেটকুরিয়ার","dir":"ltr","nativeName":"বাংলা","doc":{"title":"ব্যবহারের শর্তাবলী","updatedLabel":"হালনাগাদ: 2026-12","sections":[{"heading":"1. উদ্দেশ্য","body":"কুরিয়ারদের জন্য অফলাইন নিট লাভ হিসাবকারী অ্যাপ। সব হিসাব অনুমানভিত্তিক এবং কর বা হিসাবরক্ষণ পরামর্শ নয়।"},{"heading":"2. ট্রায়াল ও লাইসেন্স","body":"কার্ড ছাড়া ১৪ দিন। এরপর দেখা, ব্যাকআপ, পুনরুদ্ধার ও ইমেল সারাংশ ফ্রি থাকে। সম্পাদনার জন্য সাবস্ক্রিপশন ছাড়াই এককালীন কেনাকাটা (netcourier_premium) দরকার।"},{"heading":"3. রিফান্ড ও রিস্টোর","body":"পেমেন্ট ও রিফান্ড Google Play বা App Store-এর নিয়ম মেনে পরিচালিত হয়। একই অ্যাকাউন্টে রিস্টোর করা যাবে।"},{"heading":"4. ব্যাকআপ দায়িত্ব","body":"তথ্য ফোনে থাকায় রিসেট বা ফোন বদলানোর আগে নিয়মিত ব্যাকআপ নেওয়া আপনার দায়িত্ব।"},{"heading":"5. দায়বদ্ধতার সীমা","body":"প্রযোজ্য ভোক্তা অধিকার সাপেক্ষে অ্যাপটি “যেমন আছে” ভিত্তিতে প্রদান করা হয়।"}],"governingNote":"অনুবাদগুলোর মধ্যে কোনো পার্থক্য থাকলে ইংরেজি সংস্করণটিই চূড়ান্ত হিসেবে গণ্য হবে।","contactLabel":"সাপোর্ট ইমেল"},"otherTitle":"গোপনীয়তা নীতি"},"id":{"appName":"NetKurir","dir":"ltr","nativeName":"Bahasa Indonesia","doc":{"title":"Ketentuan Penggunaan","updatedLabel":"Diperbarui: 2026-12","sections":[{"heading":"1. Tujuan","body":"Kalkulator laba bersih offline untuk kurir. Angka merupakan estimasi informatif, bukan nasihat pajak atau akuntansi."},{"heading":"2. Uji Coba & Lisensi","body":"14 hari tanpa kartu. Setelahnya lihat riwayat, cadangan, pemulihan, dan email tetap gratis. Edit memerlukan pembelian sekali bayar (netcourier_premium) tanpa langganan."},{"heading":"3. Pengembalian & Pemulihan","body":"Pembayaran dan pengembalian mengikuti ketentuan Google Play atau App Store. Pulihkan pembelian di akun yang sama."},{"heading":"4. Tanggung Jawab Cadangan","body":"Karena data bersifat lokal, simpan cadangan secara berkala sebelum reset atau ganti perangkat."},{"heading":"5. Batasan Tanggung Jawab","body":"Aplikasi disediakan \"sebagaimana adanya\" sesuai hak konsumen yang berlaku."}],"governingNote":"Jika terjadi perbedaan antar terjemahan, versi bahasa Inggris yang berlaku.","contactLabel":"Email Dukungan"},"otherTitle":"Kebijakan Privasi"},"ms":{"appName":"NetKurier","dir":"ltr","nativeName":"Bahasa Melayu","doc":{"title":"Terma Penggunaan","updatedLabel":"Dikemas kini: 2026-12","sections":[{"heading":"1. Tujuan","body":"Kalkulator untung bersih luar talian untuk kurier. Semua angka ialah anggaran maklumat dan bukan nasihat cukai atau perakaunan."},{"heading":"2. Percubaan & Lesen","body":"14 hari tanpa kad. Selepas itu, paparan, sandaran, pemulihan dan e-mel kekal percuma. Suntingan memerlukan belian sekali bayar (netcourier_premium) tanpa langganan."},{"heading":"3. Bayaran Balik & Pemulihan","body":"Bayaran dan bayaran balik tertakluk kepada Google Play atau App Store. Pulihkan belian pada akaun yang sama."},{"heading":"4. Tanggungjawab Sandaran","body":"Simpan fail sandaran secara berkala sebelum menetapkan semula atau menukar peranti."},{"heading":"5. Had Liabiliti","body":"Aplikasi disediakan \"seadanya\" tertakluk kepada hak pengguna yang terpakai."}],"governingNote":"Sekiranya terdapat perbezaan antara terjemahan, versi bahasa Inggeris akan diguna pakai.","contactLabel":"E-mel Sokongan"},"otherTitle":"Dasar Privasi"},"fil":{"appName":"NetHatid","dir":"ltr","nativeName":"Filipino","doc":{"title":"Mga Tuntunin sa Paggamit","updatedLabel":"Na-update: 2026-12","sections":[{"heading":"1. Layunin","body":"Offline na calculator ng netong kita para sa mga rider. Ang mga numero ay tantya lamang at hindi payong buwis o accounting."},{"heading":"2. Trial at Lisensya","body":"14 araw nang walang card. Pagkatapos, libre pa rin ang pagtingin, backup, restore, at email. Kailangan ng isang beses na pagbili (netcourier_premium) para magdagdag o mag-edit."},{"heading":"3. Refund at Restore","body":"Ang bayad at refund ay nasa ilalim ng Google Play o App Store. Gamitin ang Ibalik ang Mga Binili sa parehong account."},{"heading":"4. Responsibilidad sa Backup","body":"Mag-save ng backup nang regular bago mag-reset o magpalit ng device."},{"heading":"5. Limitasyon ng Pananagutan","body":"Ibinibigay ang app nang \"as is\" alinsunod sa mga karapatan ng consumer."}],"governingNote":"Kung may pagkakaiba sa mga salin, ang bersyong Ingles ang mangingibabaw.","contactLabel":"Email ng Suporta"},"otherTitle":"Patakaran sa Privacy"},"vi":{"appName":"NetGiao","dir":"ltr","nativeName":"Tiếng Việt","doc":{"title":"Điều khoản sử dụng","updatedLabel":"Cập nhật: 2026-12","sections":[{"heading":"1. Mục đích","body":"Công cụ tính lợi nhuận ròng ngoại tuyến cho tài xế giao hàng. Số liệu chỉ mang tính ước tính, không thay thế tư vấn thuế hay kế toán."},{"heading":"2. Dùng thử & giấy phép","body":"14 ngày không cần thẻ. Sau đó xem lịch sử, sao lưu, khôi phục và email vẫn miễn phí. Ghi chép mới cần mua một lần (netcourier_premium), không đăng ký."},{"heading":"3. Hoàn tiền & khôi phục","body":"Thanh toán và hoàn tiền tuân theo quy định của Google Play hoặc App Store. Có thể khôi phục trên cùng tài khoản."},{"heading":"4. Trách nhiệm sao lưu","body":"Hãy lưu bản sao lưu định kỳ trước khi đặt lại hoặc thay thiết bị."},{"heading":"5. Giới hạn trách nhiệm","body":"Ứng dụng được cung cấp \"nguyên trạng\", đảm bảo các quyền người tiêu dùng bắt buộc."}],"governingNote":"Nếu có khác biệt giữa các bản dịch, bản tiếng Anh sẽ được áp dụng.","contactLabel":"Email hỗ trợ"},"otherTitle":"Chính sách bảo mật"},"th":{"appName":"เน็ตไรเดอร์","dir":"ltr","nativeName":"ไทย","doc":{"title":"ข้อกำหนดการใช้งาน","updatedLabel":"อัปเดต: 2026-12","sections":[{"heading":"1. วัตถุประสงค์","body":"เครื่องมือคำนวณกำไรสุทธิแบบออฟไลน์สำหรับไรเดอร์ ตัวเลขเป็นการประมาณการไม่ใช่คำแนะนำด้านภาษีหรือบัญชี"},{"heading":"2. ทดลองใช้และสิทธิ์การใช้งาน","body":"ทดลองฟรี 14 วันไม่ต้องใช้บัตร หลังจากนั้นการดู สำรอง กู้คืน และสรุปอีเมลยังคงฟรี การเพิ่ม/แก้ไขต้องซื้อครั้งเดียว (netcourier_premium) ไม่มีค่าสมาชิก"},{"heading":"3. การคืนเงินและกู้คืน","body":"การชำระเงินและการคืนเงินเป็นไปตามเงื่อนไขของ Google Play หรือ App Store สามารถกู้คืนบนบัญชีเดิมได้"},{"heading":"4. ความรับผิดชอบในการสำรองข้อมูล","body":"โปรดบันทึกไฟล์สำรองเป็นประจำก่อนรีเซ็ตหรือเปลี่ยนอุปกรณ์"},{"heading":"5. ข้อจำกัดความรับผิด","body":"แอปให้บริการตามสภาพที่เป็นอยู่ภายใต้สิทธิ์ผู้บริโภคตามกฎหมาย"}],"governingNote":"หากมีความแตกต่างระหว่างฉบับแปล ให้ยึดฉบับภาษาอังกฤษเป็นหลัก","contactLabel":"อีเมลฝ่ายสนับสนุน"},"otherTitle":"นโยบายความเป็นส่วนตัว"},"zh-Hans":{"appName":"骑手净账","dir":"ltr","nativeName":"简体中文","doc":{"title":"使用条款","updatedLabel":"更新日期：2026-12","sections":[{"heading":"1. 应用用途","body":"面向配送骑手的离线净利润记账工具。统计数据仅供参考，不构成税务、法律或会计建议。"},{"heading":"2. 试用与授权","body":"新安装享 14 天免卡全功能试用。到期后查看历史、备份、恢复与月度邮件仍免费；新增与编辑需一次性购买（netcourier_premium），无订阅或自动续费。"},{"heading":"3. 退款与恢复","body":"付款、退款及恢复购买均遵循 Google Play 或 App Store 条款，可在同一账号随时恢复。"},{"heading":"4. 备份责任","body":"由于数据仅存于本地，请在重置或更换设备前定期保存备份文件。"},{"heading":"5. 责任限制","body":"在保留法定消费者权利的前提下，应用按“现状”提供。"}],"governingNote":"如各语言译文存在差异，以英文版本为准。","contactLabel":"支持邮箱"},"otherTitle":"隐私政策"},"zh-Hant":{"appName":"騎手淨帳","dir":"ltr","nativeName":"繁體中文","doc":{"title":"使用條款","updatedLabel":"更新日期：2026-12","sections":[{"heading":"1. 應用用途","body":"專為外送騎手設計的離線淨利記帳工具。數據僅供參考，不構成稅務或會計建議。"},{"heading":"2. 試用與授權","body":"14 天免卡試用。到期後檢視歷史、備份、還原與郵件摘要仍免費；新增與編輯需單次購買（netcourier_premium），無訂閱或自動續約。"},{"heading":"3. 退款與還原","body":"付款與退款依 Google Play 或 App Store 條款辦理，可於相同帳號隨時還原。"},{"heading":"4. 備份責任","body":"資料僅存於本機，請在重置或更換裝置前定期儲存備份檔。"},{"heading":"5. 責任限制","body":"在保留法定消費者權利前提下，本應用依「現況」提供。"}],"governingNote":"若各語言譯本有所差異，概以英文版本為準。","contactLabel":"支援信箱"},"otherTitle":"隱私權政策"},"ja":{"appName":"ネット配達","dir":"ltr","nativeName":"日本語","doc":{"title":"利用規約","updatedLabel":"更新日: 2026-12","sections":[{"heading":"1. 目的","body":"配達員向けのオフライン純利益計算ツールです。表示数値は目安であり、税務・会計助言ではありません。"},{"heading":"2. トライアルとライセンス","body":"14日間カード不要。終了後も閲覧・バックアップ・復元・月次メールは無料です。追加・編集はサブスクなしの買い切り（netcourier_premium）で解放されます。"},{"heading":"3. 返金と復元","body":"決済・返金は Google Play または App Store の規約に従います。同じアカウントでいつでも復元できます。"},{"heading":"4. バックアップ責任","body":"データは端末内保存のため、初期化や機種変更前に定期的なバックアップをお願いします。"},{"heading":"5. 責任制限","body":"法令上の消費者権利を除き、本アプリは現状有姿で提供されます。"}],"governingNote":"翻訳版と英語版に相違がある場合は、英語版が優先されます。","contactLabel":"サポートメール"},"otherTitle":"プライバシーポリシー"},"ko":{"appName":"넷라이더","dir":"ltr","nativeName":"한국어","doc":{"title":"이용약관","updatedLabel":"업데이트: 2026-12","sections":[{"heading":"1. 앱의 목적","body":"배달 기사를 위한 오프라인 순이익 계산 도구입니다. 모든 수치는 참고용 추정치이며 세무·회계 자문이 아닙니다."},{"heading":"2. 체험 및 라이선스","body":"14일 카드 없이 무료 체험. 이후 열람, 백업, 복원, 이메일 요약은 계속 무료이며 추가·수정은 구독 없는 일회성 구매(netcourier_premium)가 필요합니다."},{"heading":"3. 환불 및 복원","body":"결제 및 환불은 Google Play 또는 App Store 정책을 따릅니다. 동일 계정에서 언제든 복원할 수 있습니다."},{"heading":"4. 백업 책임","body":"데이터가 로컬에 저장되므로 초기화 또는 기기 변경 전 정기적으로 백업해야 합니다."},{"heading":"5. 책임 제한","body":"필수 소비자 권리를 제외하고 앱은 있는 그대로 제공됩니다."}],"governingNote":"번역본 간 차이가 있을 경우 영문 버전이 우선합니다.","contactLabel":"지원 이메일"},"otherTitle":"개인정보 처리방침"}};
+      var SUPPORTED = Object.keys(DATA);
+      var ZH_TRAD = { hant: 1, tw: 1, hk: 1, mo: 1 };
+
+      function resolveLang(tag) {
+        if (!tag) return 'en';
+        var parts = String(tag).trim().replace(/_/g, '-').split('-').map(function (p) { return p.toLowerCase(); });
+        var base = parts[0];
+        if (base === 'zh') {
+          for (var i = 1; i < parts.length; i++) {
+            if (ZH_TRAD[parts[i]]) return 'zh-Hant';
+          }
+          return 'zh-Hans';
+        }
+        if (base === 'no' || base === 'nn' || base === 'nb') return 'nb';
+        if (base === 'tl' || base === 'fil') return 'fil';
+        if (base === 'iw' || base === 'he') return 'he';
+        if (base === 'in' || base === 'id') return 'id';
+        if (base === 'pes' || base === 'prs' || base === 'fa') return 'fa';
+        return DATA[base] ? base : 'en';
+      }
+
+      function detectInitialLang() {
+        var params = new URLSearchParams(window.location.search);
+        var q = params.get('lang');
+        if (q) {
+          var exact = SUPPORTED.find(function (l) { return l.toLowerCase() === q.toLowerCase(); });
+          if (exact) return exact;
+          return resolveLang(q);
+        }
+        var langs = (navigator.languages && navigator.languages.length) ? navigator.languages : [navigator.language || 'en'];
+        return resolveLang(langs[0]);
+      }
+
+      var select = document.getElementById('lang-select');
+      SUPPORTED.forEach(function (code) {
+        var opt = document.createElement('option');
+        opt.value = code;
+        opt.textContent = DATA[code].nativeName + ' (' + DATA[code].appName + ')';
+        select.appendChild(opt);
+      });
+
+      function render(lang) {
+        var entry = DATA[lang] || DATA.en;
+        document.documentElement.lang = lang;
+        document.documentElement.dir = entry.dir;
+        document.title = entry.appName + ' — ' + entry.doc.title;
+        document.getElementById('app-brand').textContent = entry.appName;
+        document.getElementById('doc-title').textContent = entry.doc.title;
+        document.getElementById('doc-meta').textContent = entry.appName + ' · ' + entry.doc.updatedLabel;
+        document.getElementById('doc-governing').textContent = entry.doc.governingNote;
+        document.getElementById('contact-label').textContent = entry.doc.contactLabel;
+        var other = document.getElementById('other-link');
+        other.textContent = entry.otherTitle;
+        other.href = 'privacy.html?lang=' + encodeURIComponent(lang);
+
+        var container = document.getElementById('doc-sections');
+        container.innerHTML = '';
+        entry.doc.sections.forEach(function (sec) {
+          var s = document.createElement('section');
+          var h = document.createElement('h2');
+          h.textContent = sec.heading;
+          var p = document.createElement('p');
+          p.textContent = sec.body;
+          s.appendChild(h);
+          s.appendChild(p);
+          container.appendChild(s);
+        });
+      }
+
+      var initial = detectInitialLang();
+      select.value = initial;
+      render(initial);
+
+      select.addEventListener('change', function () {
+        var next = select.value;
+        render(next);
+        try {
+          var url = new URL(window.location.href);
+          url.searchParams.set('lang', next);
+          window.history.replaceState({}, '', url.toString());
+        } catch (e) {}
+      });
+    })();
+  </script>
+</body>
+</html>
